@@ -1,0 +1,25 @@
+{
+  "name": "qa-developer-portfolio",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/boop281/QA-Developer-Portfolio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/boop281/QA-Developer-Portfolio/issues"
+  },
+  "homepage": "https://github.com/boop281/QA-Developer-Portfolio#readme",
+  "devDependencies": {
+    "cypress": "^15.7.1",
+    "jest": "^30.2.0"
+  }
+}
